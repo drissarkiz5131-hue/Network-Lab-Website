@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Network Lab Portfolio | Tutorials</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="fas fa-network-wired"></i> NetLab Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="labs.html">Labs</a></li>
+          <li class="nav-item"><a class="nav-link" href="tutorials.html">Tutorials</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+  </nav>
+
+  <!-- Page Header -->
+  <section class="lab-detail-header" style="padding-top: 6rem;">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <div class="hero-badge mb-3">
+            <i class="fas fa-book-open"></i> Learning Guides
+          </div>
+          <h1>Tutorials</h1>
+          <p class="lead" style="color: rgba(255,255,255,0.75);">
+            Step-by-step guides to master essential networking concepts and Cisco IOS configurations.
+          </p>
+        </div>
+        <div class="col-lg-4 text-end d-none d-lg-block">
+          <i class="fas fa-graduation-cap" style="font-size: 7rem; color: rgba(255,255,255,0.08);"></i>
+        </div>
+    </div>
+  </section>
+
+  <!-- Tutorials Grid -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Tutorial 1: VLAN -->
+        <div class="col-lg-6 fade-in-up">
+          <div class="tutorial-card">
+            <div class="d-flex align-items-center mb-3">
+              <div class="feature-icon me-3 mb-0">
+                <i class="fas fa-project-diagram"></i>
+              </div>
+              <div>
+                <h5 class="mb-0">How to Configure VLAN</h5>
+                <span class="badge-category">Switching</span>
+              </div>
+            <p class="text-secondary mb-3">
+              Learn how to create VLANs, assign ports, and verify your configuration on Cisco switches.
+            </p>
+            <div class="accordion" id="vlanAccordion">
+              <div class="accordion-item" style="background: transparent; border: 1px solid var(--border);">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#vlanSteps" style="background: var(--bg-secondary); color: var(--text-primary);">
+                    <i class="fas fa-list-ol me-2"></i>View Steps
+                  </button>
+                </h2>
+                <div id="vlanSteps" class="accordion-collapse collapse" data-bs-parent="#vlanAccordion">
+                  <div class="accordion-body" style="color: var(--text-secondary);">
+                    <ol class="mb-0">
+                      <li>Enter global configuration mode: <code>configure terminal</code></li>
+                      <li>Create a VLAN: <code>vlan [number]</code></li>
+                      <li>Name the VLAN: <code>name [vlan-name]</code></li>
+                      <li>Exit VLAN config: <code>exit</code></li>
+                      <li>Select interface: <code>interface fa0/1</code></li>
+                      <li>Set access mode: <code>switchport mode access</code></li>
+                      <li>Assign to VLAN: <code>switchport access vlan [number]</code></li>
+                      <li>Verify: <code>show vlan brief</code></li>
+                    </ol>
+                  </div>
+              </div>
+          </div>
+
+        <!-- Tutorial 2: Basic Routing -->
+        <div class="col-lg-6 fade-in-up" style="transition-delay: 0.1s;">
+          <div class="tutorial-card">
+            <div class="d-flex align-items-center mb-3">
+              <div class="feature-icon me-3 mb-0">
+                <i class="fas fa-route"></i>
+              </div>
+              <div>
+                <h5 class="mb-0">Basic Routing</h5>
+                <span class="badge-category">Routing</span>
+              </div>
+            <p class="text-secondary mb-3">
+              Understand the fundamentals of IP routing and how to configure static routes on Cisco routers.
+            </p>
+            <div class="accordion" id="routingAccordion">
+              <div class="accordion-item" style="background: transparent; border: 1px solid var(--border);">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#routingSteps" style="background: var(--bg-secondary); color: var(--text-primary);">
+                    <i class="fas fa-list-ol me-2"></i>View Steps
+                  </button>
+                </h2>
+                <div id="routingSteps" class="accordion-collapse collapse" data-bs-parent="#routingAccordion">
+                  <div class="accordion-body" style="color: var(--text-secondary);">
+                    <ol class="mb-0">
+                      <li>Configure interface IP: <code>ip address [ip] [mask]</code></li>
+                      <li>Enable interface: <code>no shutdown</code></li>
+                      <li>Add static route: <code>ip route [dest-network] [mask] [next-hop]</code></li>
+                      <li>Verify interfaces: <code>show ip interface brief</code></li>
+                      <li>Check routing table: <code>show ip route</code></li>
+                      <li>Test connectivity: <code>ping [destination]</code></li>
+                    </ol>
+                  </div>
+              </div>
+          </div>
+
+        <!-- Tutorial 3: Switch Configuration -->
+        <div class="col-lg-6 fade-in-up">
+          <div class="tutorial-card">
+            <div class="d-flex align-items-center mb-3">
+              <div class="feature-icon me-3 mb-0">
+                <i class="fas fa-exchange-alt"></i>
+              </div>
+              <div>
+                <h5 class="mb-0">Switch Configuration</h5>
+                <span class="badge-category">Switching</span>
+              </div>
+            <p class="text-secondary mb-3">
+              Essential switch setup including hostname, passwords, SSH access, and port security.
+            </p>
+            <div class="accordion" id="switchAccordion">
+              <div class="accordion-item" style="background: transparent; border: 1px solid var(--border);">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#switchSteps" style="background: var(--bg-secondary); color: var(--text-primary);">
+                    <i class="fas fa-list-ol me-2"></i>View Steps
+                  </button>
+                </h2>
+                <div id="switchSteps" class="accordion-collapse collapse" data-bs-parent="#switchAccordion">
+                  <div class="accordion-body" style="color: var(--text-secondary);">
+                    <ol class="mb-0">
+                      <li>Set hostname: <code>hostname Switch-01</code></li>
+                      <li>Enable secret: <code>enable secret [password]</code></li>
+                      <li>Console password: <code>line console 0 > password [pwd] > login</code></li>
+                      <li>VTY lines for SSH: <code>line vty 0 15 > password [pwd] > login</code></li>
+                      <li>Domain name: <code>ip domain-name lab.local</code></li>
+                      <li>Generate RSA key: <code>crypto key generate rsa</code></li>
+                      <li>Enable SSH: <code>ip ssh version 2</code></li>
+                      <li>Save config: <code>write memory</code></li>
+                    </ol>
+                  </div>
+              </div>
+          </div>
+
+        <!-- Tutorial 4: Troubleshooting -->
+        <div class="col-lg-6 fade-in-up" style="transition-delay: 0.1s;">
+          <div class="tutorial-card">
+            <div class="d-flex align-items-center mb-3">
+              <div class="feature-icon me-3 mb-0">
+                <i class="fas fa-tools"></i>
+              </div>
+              <div>
+                <h5 class="mb-0">Troubleshooting Network</h5>
+                <span class="badge-category">General</span>
+              </div>
+            <p class="text-secondary mb-3">
+              Systematic approach to diagnosing and resolving common network connectivity issues.
+            </p>
+            <div class="accordion" id="troubleAccordion">
+              <div class="accordion-item" style="background: transparent; border: 1px solid var(--border);">
+                <h2 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#troubleSteps" style="background: var(--bg-secondary); color: var(--text-primary);">
+                    <i class="fas fa-list-ol me-2"></i>View Steps
+                  </button>
+                </h2>
+                <div id="troubleSteps" class="accordion-collapse collapse" data-bs-parent="#troubleAccordion">
+                  <div class="accordion-body" style="color: var(--text-secondary);">
+                    <ol class="mb-0">
+                      <li><strong>Physical Layer:</strong> Check cables, LEDs, interface status</li>
+                      <li><strong>IP Config:</strong> Verify IP, subnet mask, gateway with <code>show ip interface brief</code></li>
+                      <li><strong>Connectivity:</strong> Test with <code>ping</code> and <code>traceroute</code></li>
+                      <li><strong>Routing:</strong> Check <code>show ip route</code> for correct routes</li>
+                      <li><strong>ACLs:</strong> Verify access lists aren't blocking traffic</li>
+                      <li><strong>DNS:</strong> Test name resolution with <code>nslookup</code></li>
+                      <li><strong>Logs:</strong> Check <code>show logging</code> for errors</li>
+                    </ol>
+                  </div>
+              </div>
+          </div>
+
+      </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="text-white mb-3"><i class="fas fa-network-wired me-2"></i>NetLab Portfolio</h5>
+          <p class="small">A technical portfolio showcasing networking skills through hands-on Cisco labs and tutorials.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="mb-3">
+            <a href="#" class="me-3"><i class="fab fa-github fa-lg"></i></a>
+            <a href="#" class="me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+            <a href="#"><i class="fas fa-envelope fa-lg"></i></a>
+          </div>
+          <p class="small mb-0">&copy; 2024 Network Lab Portfolio. Built for recruiters.</p>
+        </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

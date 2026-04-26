@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Network Lab Portfolio | Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><i class="fas fa-network-wired"></i> NetLab Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="labs.html">Labs</a></li>
+          <li class="nav-item"><a class="nav-link" href="tutorials.html">Tutorials</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item">
+            <button class="theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+              <i class="fas fa-moon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+          <div class="hero-badge fade-in-up">
+            <i class="fas fa-graduation-cap"></i> IT Student & Network Engineer
+          </div>
+          <h1 class="fade-in-up" style="transition-delay: 0.1s">Network Lab Portfolio</h1>
+          <p class="lead fade-in-up" style="transition-delay: 0.2s">
+            A comprehensive collection of Cisco networking labs, configurations, and tutorials. 
+            Built to demonstrate real-world routing, switching, and infrastructure skills.
+          </p>
+          <div class="d-flex gap-3 mt-4 fade-in-up" style="transition-delay: 0.3s">
+            <a href="labs.html" class="btn btn-primary-custom btn-lg">
+              <i class="fas fa-flask me-2"></i>Explore Labs
+            </a>
+            <a href="about.html" class="btn btn-outline-custom btn-lg">
+              <i class="fas fa-user me-2"></i>About Me
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-4 d-none d-lg-block text-center fade-in-up" style="transition-delay: 0.4s">
+          <i class="fas fa-server" style="font-size: 10rem; color: rgba(255,255,255,0.08);"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profile Section -->
+  <section class="py-5" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="card-custom fade-in-up">
+            <div class="row align-items-center">
+              <div class="col-md-3 text-center mb-4 mb-md-0">
+                <div class="profile-avatar" style="width: 120px; height: 120px; font-size: 3rem; margin: 0 auto;">
+                  <i class="fas fa-user-graduate"></i>
+                </div>
+              </div>
+              <div class="col-md-9">
+                <h3 class="mb-2">IT Student & Aspiring Network Engineer</h3>
+                <p class="text-secondary mb-3">
+                  Passionate about computer networks, Cisco technologies, and infrastructure design. 
+                  This portfolio showcases hands-on labs covering routing protocols, VLANs, NAT, DHCP, and more.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                  <span class="cert-badge"><i class="fas fa-network-wired text-info"></i> Cisco Networking</span>
+                  <span class="cert-badge"><i class="fas fa-shield-alt text-success"></i> Network Security</span>
+                  <span class="cert-badge"><i class="fas fa-server text-warning"></i> Infrastructure</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Technologies Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="text-center mb-5 fade-in-up">
+        <h2 class="mb-3">Technologies & Tools</h2>
+        <p class="text-secondary">The core technologies used across all labs and projects</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4 fade-in-up">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-route"></i>
+            </div>
+            <h5>Routing Protocols</h5>
+            <p class="text-secondary small">Static Routing, OSPF, EIGRP, BGP fundamentals</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in-up" style="transition-delay: 0.1s">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-exchange-alt"></i>
+            </div>
+            <h5>Switching</h5>
+            <p class="text-secondary small">VLANs, Trunking, STP, Inter-VLAN Routing</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in-up" style="transition-delay: 0.2s">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-globe"></i>
+            </div>
+            <h5>Infrastructure</h5>
+            <p class="text-secondary small">NAT, DHCP, DNS, ACLs, Network Services</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in-up">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h5>Cisco IOS</h5>
+            <p class="text-secondary small">CLI configuration, show commands, troubleshooting</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in-up" style="transition-delay: 0.1s">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <h5>Packet Tracer</h5>
+            <p class="text-secondary small">Network simulation, topology design, testing</p>
+          </div>
+        </div>
+        <div class="col-md-4 fade-in-up" style="transition-delay: 0.2s">
+          <div class="card-custom text-center">
+            <div class="feature-icon mx-auto">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h5>Security</h5>
+            <p class="text-secondary small">Access Control Lists, Port Security, VLAN Security</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Labs Section -->
+  <section class="py-5" style="background: var(--bg-secondary);">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-end mb-5 fade-in-up">
+        <div>
+          <h2 class="mb-2">Featured Labs</h2>
+          <p class="text-secondary mb-0">Hands-on networking labs with full configurations</p>
+        </div>
+        <a href="labs.html" class="btn btn-outline-custom d-none d-md-inline-block">View All Labs</a>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 fade-in-up">
+          <div class="lab-card">
+            <div class="lab-card-img">
+              <i class="fas fa-project-diagram"></i>
+            </div>
+            <div class="lab-card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge-difficulty badge-beginner">Beginner</span>
+                <span class="badge-category">Switching</span>
+              </div>
+              <h5 class="lab-title">VLAN Configuration</h5>
+              <p class="lab-desc">Create and manage VLANs to segment network traffic and improve security.</p>
+              <a href="lab-details.html?lab=vlan" class="btn btn-primary-custom w-100 mt-auto">
+                <i class="fas fa-arrow-right me-2"></i>View Lab
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-in-up" style="transition-delay: 0.1s">
+          <div class="lab-card">
+            <div class="lab-card-img">
+              <i class="fas fa-route"></i>
+            </div>
+            <div class="lab-card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge-difficulty badge-advanced">Advanced</span>
+                <span class="badge-category">Routing</span>
+              </div>
+              <h5 class="lab-title">OSPF Configuration</h5>
+              <p class="lab-desc">Implement dynamic routing with OSPF for automatic route discovery.</p>
+              <a href="lab-details.html?lab=ospf" class="btn btn-primary-custom w-100 mt-auto">
+                <i class="fas fa-arrow-right me-2"></i>View Lab
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 fade-in-up" style="transition-delay: 0.2s">
+          <div class="lab-card">
+            <div class="lab-card-img">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="lab-card-body">
+              <div class="d-flex gap-2 mb-2">
+                <span class="badge-difficulty badge-advanced">Advanced</span>
+                <span class="badge-category">Infrastructure</span>
+              </div>
+              <h5 class="lab-title">NAT Configuration</h5>
+              <p class="lab-desc">Configure PAT to allow private network hosts to access the internet.</p>
+              <a href="lab-details.html?lab=nat" class="btn btn-primary-custom w-100 mt-auto">
+                <i class="fas fa-arrow-right me-2"></i>View Lab
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-4 d-md-none">
+        <a href="labs.html" class="btn btn-outline-custom">View All Labs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-md-3 fade-in-up">
+          <div class="card-custom">
+            <h2 class="display-4 fw-bold" style="color: var(--accent);">6+</h2>
+            <p class="text-secondary mb-0">Network Labs</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 fade-in-up" style="transition-delay: 0.1s">
+          <div class="card-custom">
+            <h2 class="display-4 fw-bold" style="color: var(--accent);">4</h2>
+            <p class="text-secondary mb-0">Tutorials</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 fade-in-up" style="transition-delay: 0.2s">
+          <div class="card-custom">
+            <h2 class="display-4 fw-bold" style="color: var(--accent);">3</h2>
+            <p class="text-secondary mb-0">Categories</p>
+          </div>
+        </div>
+        <div class="col-6 col-md-3 fade-in-up" style="transition-delay: 0.3s">
+          <div class="card-custom">
+            <h2 class="display-4 fw-bold" style="color: var(--accent);">100%</h2>
+            <p class="text-secondary mb-0">Hands-On</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer-custom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6">
+          <h5 class="text-white mb-3"><i class="fas fa-network-wired me-2"></i>NetLab Portfolio</h5>
+          <p class="small">A technical portfolio showcasing networking skills through hands-on Cisco labs and tutorials.</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <div class="mb-3">
+            <a href="#" class="me-3"><i class="fab fa-github fa-lg"></i></a>
+            <a href="#" class="me-3"><i class="fab fa-linkedin fa-lg"></i></a>
+            <a href="#"><i class="fas fa-envelope fa-lg"></i></a>
+          </div>
+          <p class="small mb-0">&copy; 2024 Network Lab Portfolio. Built for recruiters.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
